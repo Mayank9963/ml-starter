@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ml-builds
 
 The build pass of my ML roadmap: every model written from scratch in NumPy, checked by tests
@@ -76,3 +77,6 @@ pytest tests/test_t1.py -x -q      # one node
 pytest tests/test_l3.py -k newton  # one function
 pytest -q --lf                     # only the tests that failed last time
 ```
+=======
+# ml-starter
+>>>>>>> 1aff6281553e7f983bec4b452b6be8b3d392791b
